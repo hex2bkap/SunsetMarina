@@ -25,14 +25,14 @@ Try it in your browser without downloading: https://hex2bkap.github.io/SunsetMar
 
 ## ダウンロード / Download
 
-[**Releases**](../../releases/latest) から `SunsetMarina_v1.0.1.zip`（約 38MB）をダウンロードしてください。
+[**Releases**](../../releases/latest) から `SunsetMarina_v1.0.2.zip`（約 38MB）をダウンロードしてください。
 
 1. zip を右クリック →「すべて展開」（zip の中から直接開くと動きません）
 2. 展開したフォルダの `SunsetMarina.html` をダブルクリック（Edge / Chrome 推奨）
 
 別ファイル `marina_ambience_wave_120min.mp3`（約 143MB）は、2 時間の波音です。プレーヤーでリピート再生して作業用 BGM などにお使いください。
 
-Download `SunsetMarina_v1.0.1.zip` (about 38 MB) from [Releases](../../releases/latest), extract it, and double-click `SunsetMarina.html` (Edge / Chrome recommended).
+Download `SunsetMarina_v1.0.2.zip` (about 38 MB) from [Releases](../../releases/latest), extract it, and double-click `SunsetMarina.html` (Edge / Chrome recommended).
 `marina_ambience_wave_120min.mp3` (about 143 MB) is a separate 2-hour wave-sound file.
 
 ## 操作 / Controls
@@ -53,20 +53,23 @@ Microsoft Edge / Google Chrome の最新版。Firefox など他のブラウザ�
 スマホ：iPhone 11（Safari）で、デモが動くのを確かめています。長く見ると端末が少し熱くなります。
 Phones: the demo has been tested on an iPhone 11 (Safari). It may get warm during long viewing.
 
-## 利用条件 / Terms
+## 利用条件 / License
 
-- 動画・配信・スクリーンショットへのご利用は自由です（収益化も可）。
-- クレジット表記は任意ですが、あると嬉しいです。配布元（このページ）へのリンクを添えていただければ幸いです。
-- 本ソフトの再配布（転載・ミラー・別サイトへの再アップロード）と、改変物の配布はご遠慮ください。
-- 録画した映像を「素材集」として切り売り・販売することもご遠慮ください。
-- 本ソフトは現状のまま提供され、動作の保証はありません。ご利用は自己責任でお願いします。
-- 場面に登場する名称（看板・店名・船名など）はすべて架空です。実在の人物・団体・店舗とは関係ありません。
+- 夕日マリーナは MIT ライセンスです（v1.0.2 から）。改造・再配布・販売も含めて、自由にお使いください。
+- 配布や販売をするときは、[LICENSE](LICENSE) の著作権表示とライセンス文を一緒に入れてください。
+- 録画した動画・配信・スクリーンショットも自由に使えます（収益化も可）。こちらはクレジット任意です。
+- 改造したら、教えてもらえると見に行きます。
+- 現状のまま提供され、動作の保証はありません。
+- 場面に登場する名称（看板・店名・船名など）はすべて架空です。
 - three.js（MIT ライセンス）を同梱しています。[THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) をご覧ください。
 
-- Free to use in videos, streams and screenshots (monetization allowed). Credit is optional but appreciated, with a link to this page.
-- Please do not redistribute (re-upload / mirror) this software or distribute modified versions, and do not sell recordings as a stock-footage pack.
-- Provided "as is", without warranty of any kind. All names in the scene are fictional.
-- Includes three.js (MIT License).
+- Sunset Marina is released under the MIT License (from v1.0.2). You are free to use, modify, redistribute and sell it.
+- When you distribute or sell it, please include the copyright notice and license text in [LICENSE](LICENSE).
+- Recordings, streams and screenshots are free to use as well (monetization allowed). Credit is optional for these.
+- If you make your own version, let me know - I'd love to see it.
+- Provided "as is", without warranty of any kind.
+- All names in the scene (signs, shops, boats) are fictional.
+- Includes three.js (MIT License). See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
 
 ---
 
